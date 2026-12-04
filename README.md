@@ -6,6 +6,7 @@
 CS + Cognitive Science @ Rutgers · graduating May 2027</p>
 
 <p align="center">
+  <a href="https://www.rohan-sharma.dev"><img src="https://img.shields.io/badge/Website-rohan--sharma.dev-1C1B19?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: rohan-sharma.dev" /></a>
   <a href="https://www.linkedin.com/in/rohansh2017/"><img src="https://img.shields.io/badge/LinkedIn-rohansh2017-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:rohansh2017@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/rohansh2017/"><img src="https://img.shields.io/badge/Open%20to-New--grad%20SWE%20%2F%20AI%20%C2%B7%20NYC%20%C2%B7%202027-2EA44F?style=for-the-badge" alt="Open to new-grad SWE and AI roles in NYC, 2027" /></a>
